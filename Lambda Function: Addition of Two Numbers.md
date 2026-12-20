@@ -15,6 +15,7 @@ print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any 
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="841" height="142" alt="image" src="https://github.com/user-attachments/assets/a7bad706-a1e8-4c83-92ec-436df5e2a45d" />
+
 
 ## Result
