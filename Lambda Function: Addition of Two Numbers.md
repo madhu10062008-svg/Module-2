@@ -19,3 +19,4 @@ print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any 
 
 
 ## Result
+Successfully wrote a Python program that defines a lambda function which takes two arguments a and b, and returns their sum.
