@@ -33,3 +33,4 @@ else:
 <img width="427" height="287" alt="image" src="https://github.com/user-attachments/assets/b144c5a7-7d70-484f-a174-0c474377107f" />
 
 ## Result
+Successfully wrote a Python program that checks whether a given number is a palindrome using loops.
