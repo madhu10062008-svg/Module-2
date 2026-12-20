@@ -43,4 +43,4 @@ for n in range(rows):
 <img width="583" height="392" alt="image" src="https://github.com/user-attachments/assets/a9d84656-e32a-43cf-8239-4124adba6394" />
 
 ## Result
-
+Successfully wrote a Python program that generates Pascal's Triangle using numbers. The number of rows is accepted from the user.
