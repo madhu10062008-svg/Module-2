@@ -22,3 +22,4 @@ print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denom
 <img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/fdc12e46-0e08-434c-8878-b86dfbc32ca5" />
 
 ## Result
+Successfully wrote a Python program that defines a function which accepts two values and returns their modulo using the % operator.
